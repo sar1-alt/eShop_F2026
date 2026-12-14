@@ -183,4 +183,9 @@ public class Order
     }
 
     public decimal GetTotal() => _orderItems.Sum(o => o.Units * o.UnitPrice);
+
+
+    public decimal GetSalesTax() => GetTotal() * 0.065;
+
+    public decimal GetGrandTotal() => GetTotal() + GetSalesTax();
 }

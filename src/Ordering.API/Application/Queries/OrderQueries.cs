@@ -24,6 +24,8 @@ public class OrderQueries(OrderingContext context)
             Zipcode = order.Address.ZipCode,
             Status = order.OrderStatus.ToString(),
             Total = order.GetTotal(),
+            SalesTax = order.GetSalesTax(),
+            GrandTotal = order.GetGrandTotal(),
             OrderItems = order.OrderItems.Select(oi => new Orderitem
             {
                 ProductName = oi.ProductName,

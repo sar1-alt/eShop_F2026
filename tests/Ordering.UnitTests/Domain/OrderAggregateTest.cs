@@ -103,6 +103,8 @@ public class OrderAggregateTest
             .Build();
 
         Assert.AreEqual(20.0m, order.GetTotal());
+        Assert.AreEqual(1.3m, order.GetSalesTax());
+        Assert.AreEqual(21.3m, order.GetGrandTotal());
     }
 
     [TestMethod]
